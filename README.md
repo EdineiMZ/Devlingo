@@ -95,9 +95,6 @@ Para criar uma lição, adicione um item em `src/mocks/lessonsData.ts`.
 - [ ] Liberar as unidades conforme o progresso
 - [ ] Trocar o login simulado por autenticação real
 - [ ] Adicionar testes
- 
-## Autor
- 
-Feito por [Edinei Zanol](https://github.com/EdineiMZ).
+
  
 Projeto de estudo, sem vínculo com o Duolingo.
