@@ -14,8 +14,6 @@ const Signup = () => {
       alert("As senhas não coincidem!");
       return;
     }
-
-    console.log({ name, email, senha });
   };
 
   return (
